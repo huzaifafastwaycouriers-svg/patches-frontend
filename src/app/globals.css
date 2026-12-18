@@ -1,3 +1,4 @@
+@import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@500;600;700&family=Syne:wght@600;700;800&display=swap");
 @import "tailwindcss";
 @import "react-phone-input-2/lib/style.css";
 
@@ -22,6 +23,22 @@ body {
   background: var(--background);
   color: var(--foreground);
   font-family: var(--font-instrument-sans);
+}
+
+.font-home {
+  font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+.font-display {
+  font-family: "Space Grotesk", sans-serif;
+}
+
+.font-brand {
+  font-family: "Syne", sans-serif;
+}
+
+.accordion-content {
+  transition: max-height 0.3s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.3s ease;
 }
 
 /* ----------------right to left--------------- */
