@@ -1,7 +1,7 @@
 ﻿import parse from "html-react-parser";
 
 export default function HowItWorks() {
-  return parse(String.raw`
+  return parse(`
 <section class="py-20 bg-slate-50 border-b border-slate-200" id="how-it-works">
 <div class="max-w-7xl mx-auto px-4 md:px-8">
 <div class="text-center max-w-2xl mx-auto mb-16 space-y-3">
@@ -56,4 +56,5 @@ export default function HowItWorks() {
 </section>
 `);
 }
+
 

@@ -1,7 +1,7 @@
 ﻿import parse from "html-react-parser";
 
 export default function QualityShowcase() {
-  return parse(String.raw`
+  return parse(`
 <section class="py-20 bg-slate-900 text-white border-b border-slate-800" id="quality-showcase">
 <div class="max-w-7xl mx-auto px-4 md:px-8">
 <div class="text-center max-w-2xl mx-auto mb-14 space-y-2">
@@ -80,4 +80,5 @@ export default function QualityShowcase() {
 </section>
 `);
 }
+
 
