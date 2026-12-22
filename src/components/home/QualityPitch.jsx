@@ -1,7 +1,7 @@
 ﻿import parse from "html-react-parser";
 
 export default function QualityPitch() {
-  return parse(String.raw`
+  return parse(`
 <section class="py-20 bg-white border-b border-slate-200">
 <div class="max-w-7xl mx-auto px-4 md:px-8">
 <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
@@ -60,4 +60,5 @@ export default function QualityPitch() {
 </section>
 `);
 }
+
 

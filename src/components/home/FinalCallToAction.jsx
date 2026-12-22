@@ -1,7 +1,7 @@
 ﻿import parse from "html-react-parser";
 
 export default function FinalCallToAction() {
-  return parse(String.raw`
+  return parse(`
 <section class="py-20 bg-[#111315] text-white relative overflow-hidden" id="quote-cta">
 <div class="max-w-4xl mx-auto px-4 md:px-8 text-center relative z-10 space-y-6">
 <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 text-[11px] font-bold tracking-widest text-slate-300 uppercase">
@@ -34,4 +34,5 @@ export default function FinalCallToAction() {
 </section>
 `);
 }
+
 

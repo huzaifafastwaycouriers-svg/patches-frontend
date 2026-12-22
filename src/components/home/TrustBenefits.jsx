@@ -1,7 +1,7 @@
 ﻿import parse from "html-react-parser";
 
 export default function TrustBenefits() {
-  return parse(String.raw`
+  return parse(`
 <section class="bg-white border-b border-slate-200 py-8">
 <div class="max-w-7xl mx-auto px-4 md:px-8">
 <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8">
@@ -58,4 +58,5 @@ export default function TrustBenefits() {
 </section>
 `);
 }
+
 

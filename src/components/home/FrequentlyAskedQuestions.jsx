@@ -1,7 +1,7 @@
 ﻿import parse from "html-react-parser";
 
 export default function FrequentlyAskedQuestions() {
-  return parse(String.raw`
+  return parse(`
 <section class="py-20 bg-slate-50 border-b border-slate-200" id="faq">
 <div class="max-w-4xl mx-auto px-4 md:px-8">
 <div class="text-center mb-14 space-y-3">
@@ -80,4 +80,5 @@ export default function FrequentlyAskedQuestions() {
 </section>
 `);
 }
+
 
